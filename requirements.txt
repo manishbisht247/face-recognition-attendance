@@ -1,0 +1,19 @@
+# Minimal dependencies for this face recognition project
+# Use a virtual environment before installing
+opencv-contrib-python
+numpy
+pandas
+streamlit
+Pillow
+streamlit-webrtc
+av
+
+
+# | Library              | Purpose                   | Where Used                 |
+# | -------------------- | ------------------------- | -------------------------- |
+# | **NumPy**            | Fast math for arrays      | image data, model vectors  |
+# | **Pandas**           | Store/manage attendance   | CSV logs                   |
+# | **Streamlit**        | Build the web UI          | whole app                  |
+# | **Pillow**           | Image loading/formatting  | uploaded images            |
+# | **streamlit-webrtc** | Live webcam streaming     | real-time face recognition |
+# | **av**               | Convert frames for WebRTC | passes frames to callback  |
